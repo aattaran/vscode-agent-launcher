@@ -6,6 +6,8 @@
 
 **零依赖 MCP 服务器 + VS Code 插件：让任意 AI Agent（Antigravity、Claude Desktop、Cursor、Codex）直接列出已打开的 VS Code 窗口与终端，并在对应工作区里启动可见、可交互的 `claude` / `codex` / `gemini` / `kimi` / `aider` 终端标签页。**
 
+![vscode-agent-launcher demo](screenshots/demo.gif)
+
 ---
 
 ## 安全设计

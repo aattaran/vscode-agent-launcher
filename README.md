@@ -6,6 +6,8 @@ English | [简体中文](README.zh-CN.md)
 
 **Zero-dependency MCP server + VS Code extension that lets any AI agent (Antigravity, Claude Desktop, Cursor, Codex) inspect open VS Code windows and launch visible interactive `claude`, `codex`, `gemini`, `kimi`, or `aider` terminal tabs.**
 
+![vscode-agent-launcher demo](screenshots/demo.gif)
+
 Headless subagents hide their work in background logs. `vscode-agent-launcher` lets one AI agent spawn a **real, visible, interactive terminal tab** inside the matching VS Code window so you can watch, steer, or take over at any time.
 
 ---

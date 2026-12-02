@@ -16,6 +16,7 @@
     "src/",
     "vscode-extension/",
     "scripts/",
+    "screenshots/",
     "server.json",
     "glama.json",
     "README.md",
