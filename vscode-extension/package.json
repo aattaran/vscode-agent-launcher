@@ -1,0 +1,36 @@
+{
+  "name": "vscode-agent-launcher",
+  "displayName": "VS Code Agent Launcher",
+  "description": "Lets local MCP agents (Antigravity, Claude Desktop, Cursor, Codex) list open VS Code windows/terminals and launch visible interactive coding-agent tabs over an owner-only 0600 Unix socket.",
+  "version": "0.1.0",
+  "publisher": "aattaran",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "vscodeAgentLauncher.status",
+        "title": "VS Code Agent Launcher: Show Socket Status"
+      }
+    ],
+    "configuration": {
+      "title": "VS Code Agent Launcher",
+      "properties": {
+        "vscodeAgentLauncher.workspaceRoots": {
+          "type": "array",
+          "items": { "type": "string" },
+          "default": [],
+          "description": "Optional list of allowed parent directories for launched workspaces (open VS Code workspace folders are always allowed)."
+        }
+      }
+    }
+  }
+}

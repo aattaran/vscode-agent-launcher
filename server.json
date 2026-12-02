@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.aattaran/vscode-agent-launcher",
+  "title": "VS Code Agent Launcher",
+  "description": "Zero-dependency MCP server + VS Code extension that lets AI agents list open VS Code windows/terminals and launch visible interactive Claude Code, Codex, Gemini, Kimi, or Aider tabs over an owner-only 0600 Unix socket.",
+  "repository": {
+    "url": "https://github.com/aattaran/vscode-agent-launcher",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "vscode-agent-launcher",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
