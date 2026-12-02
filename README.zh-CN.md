@@ -36,7 +36,7 @@ claude mcp add vscode-launcher -- npx -y github:aattaran/vscode-agent-launcher
 
 ## 作者与生态
 
-- 订阅技术通讯：[Substack](https://alieyar.substack.com) · 全部项目：[zoops.dev](https://zoops.dev)
+- 订阅技术通讯：[Substack](https://alizoops.substack.com) · 全部项目：[zoops.dev](https://zoops.dev)
 - 关注 [@aattaran](https://github.com/aattaran) 获取后续开源多 Agent 工具
 - 同时查看 [subagents-mcp](https://github.com/aattaran/subagents-mcp)（零 API 费用多模型 MCP）与 [deepclaude](https://github.com/aattaran/deepclaude)（★2,200+）
 

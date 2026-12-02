@@ -71,7 +71,7 @@ npm test
 
 ## Built by Ali Attaran
 
-- **Newsletter (new open-source drops & engineering teardowns):** [Subscribe on Substack](https://alieyar.substack.com)
+- **Newsletter (new open-source drops & engineering teardowns):** [Subscribe on Substack](https://alizoops.substack.com)
 - Follow [@aattaran](https://github.com/aattaran) or browse all tools & apps at [zoops.dev](https://zoops.dev)
 - Also see [subagents-mcp](https://github.com/aattaran/subagents-mcp) (\$0 API multi-model MCP bridge) and [deepclaude](https://github.com/aattaran/deepclaude) (★2,200+)
 - Contact: `ali@zoops.dev`
