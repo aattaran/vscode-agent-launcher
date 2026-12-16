@@ -2,6 +2,8 @@
 
 English | [简体中文](README.zh-CN.md)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-aattaran-vscode-agent-launcher-e8e32ea8/badge.svg)](https://www.tensorblock.co/mcp/servers/github-aattaran-vscode-agent-launcher-e8e32ea8)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 **Zero-dependency MCP server + VS Code extension that lets any AI agent (Antigravity, Claude Desktop, Cursor, Codex) inspect open VS Code windows and launch visible interactive `claude`, `codex`, `gemini`, `kimi`, or `aider` terminal tabs.**
