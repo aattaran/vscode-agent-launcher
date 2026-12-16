@@ -2,6 +2,8 @@
 
 [English](README.md) | 简体中文
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-aattaran-vscode-agent-launcher-e8e32ea8/badge.svg)](https://www.tensorblock.co/mcp/servers/github-aattaran-vscode-agent-launcher-e8e32ea8)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 **零依赖 MCP 服务器 + VS Code 插件：让任意 AI Agent（Antigravity、Claude Desktop、Cursor、Codex）直接列出已打开的 VS Code 窗口与终端，并在对应工作区里启动可见、可交互的 `claude` / `codex` / `gemini` / `kimi` / `aider` 终端标签页。**
